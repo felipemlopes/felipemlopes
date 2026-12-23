@@ -1,6 +1,6 @@
-# Felipe Lopes
+# Felipe Marcanth Lopes
 
-Desenvolvedor **full-stack** e fundador da **[FML Tech](https://fmlsoftware.com.br)**, software house de Novo Hamburgo/RS focada em SaaS B2B, agentes de IA e blockchain.
+Desenvolvedor **backend e full-stack** com mais de 12 anos de experiência, hoje Engenheiro de Software Sênior na **[FML Tech](https://fmlsoftware.com.br)**. Trabalho principalmente com PHP/Laravel e Python e levo IA generativa para dentro dos produtos, com agentes e RAG em produção.
 
 Construo produtos de ponta a ponta: arquitetura, backend, frontend, serviços de IA e infraestrutura. Bacharel em Ciência da Computação (Feevale), com especialização em segurança de redes.
 
@@ -35,6 +35,6 @@ O código dos produtos é privado. Cada repositório abaixo apresenta o problema
 
 ### Contato
 
-[fmlsoftware.com.br](https://fmlsoftware.com.br)
+[LinkedIn](https://www.linkedin.com/in/felipemarcanthlopes/) · [fmlsoftware.com.br](https://fmlsoftware.com.br)
 
 Aberto a vagas remotas e a projetos sob demanda.
